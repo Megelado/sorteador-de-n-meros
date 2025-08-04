@@ -12,6 +12,7 @@ header {
 
 header h2 {
   padding-left: 11px;
+  letter-spacing: -4%;
 }
 
 @media (width <= 390px) and (max-width: 768px) {
