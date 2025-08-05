@@ -79,6 +79,22 @@ body {
   display: initial;
 }
 
+.disabled {
+  display: none;
+}
+
+.enable {
+  display: initial;
+}
+
+.enable-mobile {
+  display: none;
+}
+
+.disabled-mobile {
+  display: none;
+}
+
 .container {
   width: 68.625rem;
   height: 25.75rem;
@@ -96,6 +112,14 @@ body {
     display: initial;
   }
   .desktop-only {
+    display: none;
+  }
+
+  .enable-mobile {
+    display: initial;
+  }
+
+  .disabled-mobile {
     display: none;
   }
 

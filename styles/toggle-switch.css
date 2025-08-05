@@ -28,14 +28,18 @@
 .slider:before {
   position: absolute;
   content: "";
-  height: .875rem;
-  width: .875rem;
-  left: 4px;
+  height: 14px;
+  width: 14px;
+  left: 2px;
   top: 3px;
   background-color: white;
-  -webkit-transition: .4s;
   transition: .4s;
 }
+
+input:checked+.slider:before {
+  transform: translateX(10px);
+}
+
 
 input:checked+.slider {
   background-image: var(--gradient-bg);
@@ -43,12 +47,6 @@ input:checked+.slider {
 
 input:focus+.slider {
   box-shadow: 0 0 1px #2196F3;
-}
-
-input:checked+.slider:before {
-  -webkit-transform: translateX(9px);
-  -ms-transform: translateX(9px);
-  transform: translateX(9px);
 }
 
 /* Rounded sliders */
@@ -65,9 +63,10 @@ input:checked+.slider:before {
   display: flex;
   align-items: center;
   justify-content: center;
-  /* margin-top: 1.25rem; */
+  margin-top: 1.25rem;
   width: 148px;
-  height: 20px;
+  /* height: 20px; */
+  text-align: left;
 }
 
 .no-repeat {
@@ -75,27 +74,22 @@ input:checked+.slider:before {
   margin-left: 8px;
   height: 20px;
   margin-bottom: 0;
+  width: 110px;
 }
 
-@media (max-width: 390px) {
-
-  .switch {
-    position: relative;
-    display: inline-block;
+@media (width <=390px) and (max-width: 768px) {
+  .slider {
     width: 30px;
     height: 20px;
   }
 
-  .checkbox-flex {
-    width: 100%;
-    justify-content: center;
-    margin-top: 1.25rem;
-    /* ou flex-start */
+  .slider:before {
+    width: 16px;
+    height: 16px;
+    top: 2px;
   }
 
   .no-repeat {
-    width: 100%;
-    text-align: center;
-    margin-left: 8px;
+    margin-left: 1.75rem;
   }
 }

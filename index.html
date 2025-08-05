@@ -23,7 +23,7 @@
     <div class="content-1">
       <div class="overline">online - gratuito</div>
       <h1>Sorteador de números</h1>
-      <div class="mobile-only form-loop">
+      <div class="mobile-only form-loop-mobile enable-mobile">
         <form>
           <label class="label-lg">Quero sortear:</label>
           <p class="info">Defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na
@@ -34,19 +34,19 @@
               <div class="drawn-number">
                 <label for="drawn-number">números</label>
                 <div class="input-wrapper">
-                  <input type="text" name="drawn-number" id="drawn-number">
+                  <input type="text" name="drawn-number" id="drawn-number-mobile">
                 </div>
               </div>
               <div class="min-number">
                 <label for="min-number">de</label>
                 <div class="input-wrapper">
-                  <input type="text" name="min-number" id="min-number">
+                  <input type="text" name="min-number" id="min-number-mobile">
                 </div>
               </div>
               <div class="max-number">
                 <label for="max-number">de</label>
                 <div class="input-wrapper">
-                  <input type="text" name="max-number" id="max-number">
+                  <input type="text" name="max-number" id="max-number-mobile">
                 </div>
               </div>
 
@@ -57,22 +57,34 @@
                 <input type="checkbox">
                 <span class="slider round"></span>
               </label>
-              <p class="no-repeat">Não repetir número</p>
+              <p class="no-repeat" id="no-repeat-mobile">Não repetir número</p>
             </div>
           </div>
           <div class="button-wrapper">
-            <button class="button" type="submit">sortear <img src="assets/icons/arrow.svg" alt=""></button>
+            <button class="button" type="submit" id="range">sortear <img src="assets/icons/arrow.svg" alt=""></button>
           </div>
 
         </form>
+      </div>
+      <div class="form-result-mobile mobile-only disabled-mobile">
+        <label class="label-lg" for="">Resultado do sorteio</label>
+        <div class="overline">1º resultado</div>
+        <div class="result">
+          <strong>23</strong>
+          <strong>12</strong>
+          <strong>14</strong>
+          <strong>100</strong>
+        </div>
+        <div class="button-wrapper">
+          <button class="button" type="button" class="retry-mobile" id="retry-mobile">sortear novamente <img src="assets/icons/retry.svg"
+              alt=""></button>
+        </div>
       </div>
       <div class="question">
         <img src="assets/icons/questions.svg" alt="">
         <p>Como funciona o sorteador de números?</p>
       </div>
-      <p id="text-1" class="text">O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do
-        intervalo especificado pelo
-        usuário.</p>
+      <p id="text-1" class="text">O sorteador utiliza um algoritmo de geração aleatória para criar números dentro do intervalo especificado pelo usuário.</p>
       <div class="question">
         <img src="assets/icons/questions.svg" alt="">
         <p>Posso escolher o intervalo dos números?</p>
@@ -80,7 +92,7 @@
       <p id="text-2" class="text">Sim, você pode definir os valores mínimo e máximo para o intervalo dos números
         sorteados.</p>
     </div>
-    <div class="form-loop desktop-only">
+    <div class="form-loop desktop-only enable">
       <form>
         <label class="label-lg">Quero sortear:</label>
         <p>Defina o intervalo e a quantidade de números, clique em "Sortear" e veja os resultados na tela. É rápido e
@@ -113,14 +125,28 @@
               <input type="checkbox">
               <span class="slider round"></span>
             </label>
-            <p class="no-repeat">Não repetir número</p>
+            <p class="no-repeat" id="no-repeat-desktop">Não repetir número</p>
           </div>
         </div>
 
         <div class="button-wrapper">
-          <button class="button" type="submit">sortear <img src="assets/icons/arrow.svg" alt=""></button>
+          <button class="button" type="submit" id="range">sortear <img src="assets/icons/arrow.svg" alt=""></button>
         </div>
       </form>
+    </div>
+    <div class="form-result desktop-only disabled">
+      <label class="label-lg" for="">Resultado do sorteio</label>
+      <div class="overline">1º resultado</div>
+      <div class="result">
+        <strong>23</strong>
+        <strong>12</strong>
+        <strong>14</strong>
+        <strong>100</strong>
+      </div>
+      <div class="button-wrapper">
+        <button class="button" type="button" class="retry" id="retry">sortear novamente <img src="assets/icons/retry.svg"
+            alt=""></button>
+      </div>
     </div>
   </div>
   <script src="scripts.js"></script>
